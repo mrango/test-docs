@@ -1,0 +1,1 @@
+{"_invocation_id": "e75076ce-7d82-45d7-a61c-207500237886", "linked": {"0": {"name": "source.flusso_commerciale.eOS.EXTERNAL__EOS__CORE__CONTRACT", "type": "source", "succ": [1]}, "1": {"name": "model.flusso_commerciale.STG_EOS_CORE_CONTRACT", "type": "model"}, "2": {"name": "model.flusso_commerciale.prova", "type": "model"}}}
